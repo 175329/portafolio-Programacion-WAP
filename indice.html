@@ -586,11 +586,14 @@
   }
 </style>
 <style>
+.table-scroll { overflow-x: auto; }
 .idx-table td, .idx-table th { vertical-align: middle; }
 .idx-table .idx-key { font-family: var(--font-mono); color: var(--cyan); white-space: nowrap; width: 90px; }
 .idx-table td a { color: var(--text-bright); text-decoration: none; }
 .idx-table td a:hover { color: var(--cyan); text-decoration: underline; }
-.idx-table .idx-open { text-align: right; white-space: nowrap; width: 120px; }
+.idx-table .idx-open { text-align: right; white-space: nowrap; width: 200px; }
+.idx-table .idx-open .btn-sm { margin-left: 6px; }
+.idx-nopdf { display: inline-block; margin-left: 6px; color: var(--text-dim, #6b7685); font-size: 0.78rem; font-style: italic; }
 .btn-sm { padding: 6px 14px; font-size: 0.8rem; }
 .idx-table .idx-open a { text-decoration: none; }
 </style>
@@ -627,8 +630,8 @@
     <h2>Índice del portafolio</h2>
     <div class="panel reveal">
       <p>
-        Índice de las <strong>18 actividades y proyectos</strong> evaluables del portafolio, agrupados por parcial. Cada enlace
-        abre la documentación de la actividad en una pestaña nueva, con su evidencia y su descarga en formato PDF.
+        Índice de las actividades y proyectos del portafolio, agrupados por parcial. Cada fila abre la documentación
+        de la actividad en una pestaña nueva y, donde existe, ofrece la descarga directa de su documento.
       </p>
     </div>
   </section>
@@ -640,27 +643,39 @@
     <h2>Parcial 1</h2>
     <div class="panel reveal table-scroll">
       <table class="qa-table idx-table">
-        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlace</th></tr></thead>
+        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlaces</th></tr></thead>
         <tbody>
           <tr>
             <td class="idx-key">Act.01</td>
             <td><a href="actividad1.html" target="_blank" rel="noopener">Análisis en grupo de un ciberataque real y su impacto empresarial</a></td>
-            <td class="idx-open"><a href="actividad1.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad1.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%201/Act01-NotPetya-175329.pdf" download="CasanovaDeLaMadridJuanPablo_Act01.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.03</td>
             <td><a href="actividad3.html" target="_blank" rel="noopener">No presiones Esc… todavía</a></td>
-            <td class="idx-open"><a href="actividad3.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad3.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <span class="idx-nopdf">sin PDF</span>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.04</td>
             <td><a href="actividad4.html" target="_blank" rel="noopener">Una página demasiado convincente</a></td>
-            <td class="idx-open"><a href="actividad4.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad4.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%201/Actividad4-Una-pagina-demasiado-convinciente.pdf" download="CasanovaDeLaMadridJuanPablo_Act04.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">PR01</td>
             <td><a href="proyectoP1.html" target="_blank" rel="noopener">De la teoría a la práctica: walkthrough en acción (guía y video)</a></td>
-            <td class="idx-open"><a href="proyectoP1.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="proyectoP1.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%201/reporte_snakeoil.pdf" download="CasanovaDeLaMadridJuanPablo_PR01.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -674,52 +689,79 @@
     <h2>Parcial 2</h2>
     <div class="panel reveal table-scroll">
       <table class="qa-table idx-table">
-        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlace</th></tr></thead>
+        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlaces</th></tr></thead>
         <tbody>
           <tr>
             <td class="idx-key">Act.07</td>
             <td><a href="actividad7.html" target="_blank" rel="noopener">Road to hall of fame — File Path Traversal: simple case</a></td>
-            <td class="idx-open"><a href="actividad7.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad7.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_07_File_Path_Traversal.pdf" download="CasanovaDeLaMadridJuanPablo_Act07.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.08</td>
             <td><a href="actividad8.html" target="_blank" rel="noopener">Road to hall of fame — Traversal sequences blocked with absolute path bypass</a></td>
-            <td class="idx-open"><a href="actividad8.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad8.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_08_File_Path_Traversal_Bypass.pdf" download="CasanovaDeLaMadridJuanPablo_Act08.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.09</td>
             <td><a href="actividad9.html" target="_blank" rel="noopener">Road to hall of fame — Traversal sequences stripped non-recursively</a></td>
-            <td class="idx-open"><a href="actividad9.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad9.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_09_File_Path_Traversal_non-recursively.pdf" download="CasanovaDeLaMadridJuanPablo_Act09.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.10</td>
             <td><a href="actividad10.html" target="_blank" rel="noopener">Road to hall of fame — Traversal sequences stripped with superfluous URL-decode</a></td>
-            <td class="idx-open"><a href="actividad10.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad10.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_10_File_Path_Traversal_URL-decode.pdf" download="CasanovaDeLaMadridJuanPablo_Act10.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.11</td>
             <td><a href="actividad11.html" target="_blank" rel="noopener">Road to hall of fame — Validation of start of path</a></td>
-            <td class="idx-open"><a href="actividad11.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad11.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_11_File_Path_Traversal_start of path.pdf" download="CasanovaDeLaMadridJuanPablo_Act11.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.12</td>
             <td><a href="actividad12.html" target="_blank" rel="noopener">Road to hall of fame — Validation of file extension with null byte bypass</a></td>
-            <td class="idx-open"><a href="actividad12.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad12.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad_12_File_Path_Traversal_NULL_BYTE_BYPASS.pdf" download="CasanovaDeLaMadridJuanPablo_Act12.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.13</td>
             <td><a href="actividad13.html" target="_blank" rel="noopener">Red team report: pentesting My File Server 1</a></td>
-            <td class="idx-open"><a href="actividad13.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad13.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Reporte_Actividad_13.pdf" download="CasanovaDeLaMadridJuanPablo_Act13.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.14</td>
             <td><a href="actividad14.html" target="_blank" rel="noopener">Ciberseguridad en una mirada — Infografía: protección de tus datos</a></td>
-            <td class="idx-open"><a href="actividad14.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad14.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%202/Actividad14.pdf" download="CasanovaDeLaMadridJuanPablo_Act14.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">PR02</td>
             <td><a href="proyectoP2.html" target="_blank" rel="noopener">Blindando la información: gobernanza y cumplimiento</a></td>
-            <td class="idx-open"><a href="proyectoP2.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="proyectoP2.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="zip/Casanova_De_La_Madrid_JuanPablo_PR02.zip" download="CasanovaDeLaMadridJuanPablo_PR02.zip" class="btn btn-ghost btn-sm">ZIP ↓</a>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -733,37 +775,55 @@
     <h2>Parcial 3</h2>
     <div class="panel reveal table-scroll">
       <table class="qa-table idx-table">
-        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlace</th></tr></thead>
+        <thead><tr><th>Clave</th><th>Actividad</th><th>Enlaces</th></tr></thead>
         <tbody>
           <tr>
             <td class="idx-key">Act.15</td>
             <td><a href="actividad15.html" target="_blank" rel="noopener">La fotografía como testigo: extracción de metadatos GPS para geolocalización</a></td>
-            <td class="idx-open"><a href="actividad15.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad15.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/Actividad15.pdf" download="CasanovaDeLaMadridJuanPablo_Act15.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.16</td>
             <td><a href="actividad16.html" target="_blank" rel="noopener">La verdad en los bits: adquisición forense con FTK Imager</a></td>
-            <td class="idx-open"><a href="actividad16.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad16.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/Actividad16.pdf" download="CasanovaDeLaMadridJuanPablo_Act16.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.17</td>
             <td><a href="actividad17.html" target="_blank" rel="noopener">La memoria del crimen: extracción de evidencia de un volcado RAM</a></td>
-            <td class="idx-open"><a href="actividad17.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad17.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/Actividad17.pdf" download="CasanovaDeLaMadridJuanPablo_Act17.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.18</td>
             <td><a href="actividad18.html" target="_blank" rel="noopener">La investigación forense: la huella digital de un cibercriminal</a></td>
-            <td class="idx-open"><a href="actividad18.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad18.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/Actividad18.pdf" download="CasanovaDeLaMadridJuanPablo_Act18.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">Act.19</td>
             <td><a href="actividad19.html" target="_blank" rel="noopener">Los primeros minutos cuentan: adquisición forense en escenas del crimen digital</a></td>
-            <td class="idx-open"><a href="actividad19.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="actividad19.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/Actividad19.pdf" download="CasanovaDeLaMadridJuanPablo_Act19.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
           <tr>
             <td class="idx-key">PR03</td>
             <td><a href="proyectoP3.html" target="_blank" rel="noopener">Operación narcos</a></td>
-            <td class="idx-open"><a href="proyectoP3.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a></td>
+            <td class="idx-open">
+              <a href="proyectoP3.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Abrir ↗</a>
+              <a href="pdf/Parcial%203/PR03.pdf" download="CasanovaDeLaMadridJuanPablo_PR03.pdf" class="btn btn-ghost btn-sm">PDF ↓</a>
+            </td>
           </tr>
         </tbody>
       </table>
